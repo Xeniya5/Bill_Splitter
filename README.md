@@ -1,0 +1,1 @@
+This project helps you easily split a restaurant bill equally among friends. Simply enter the number of people and the total bill amount, and the app calculates how much each person should pay. In this project, I worked with dictionaries and the random module.
